@@ -56,6 +56,8 @@ The firmware uses `M5.BtnA.isPressed()` in the main loop with non-blocking debou
 
 The built-in screen uses the known-good StickS3 landscape rotation with a larger vertically stacked layout and simple drawn icons for heart rate, SpO2, altitude, and logging state.
 
+![M5StickS3 Altoxymeter display screenshot](docs/screenshot.svg)
+
 ## Pin Notes
 
 The firmware forces M5Unified's fallback board profile to `board_M5StickS3` and sets the display brightness explicitly. This avoids the ESP32-S3 default fallback profile being used if board auto-detection misses the StickS3.
