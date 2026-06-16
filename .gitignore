@@ -1,0 +1,7 @@
+.pio/
+*.log
+.vscode/
+.idea/
+*.elf
+*.map
+*.tmp
